@@ -1,0 +1,9 @@
+faiss-cpu
+langchain-community>=0.3
+langchain-ollama>=0.3
+langchain-text-splitters>=0.3
+openpyxl
+pandas
+pypdf
+python-docx
+unstructured[xlsx]
