@@ -4,9 +4,19 @@ Fills a university course-report form from the documents a quality-assurance off
 course: the course specification, the grade statistics sheet and the student survey export. The output
 is the filled Word form, ready for the department council.
 
-I built it in 2025 for the Quality Assurance Center's course-report workflow at Pharos University in
-Alexandria (Form no. 16) and tested it on the Pharmacology I (PLC 301) documents for the Fall 2024-2025
-semester.
+The project was built in 2025 for the Quality Assurance Center's course-report workflow at Pharos
+University in Alexandria (Form no. 16); the test used the Pharmacology I (PLC 301) documents for the
+Fall 2024-2025 semester.
+
+## Team
+
+Built for the university's quality-assurance office by:
+
+- Moustafa Zaalouk
+- Filopater Hany
+- Mohammed Hossam
+- Mohamed Kamal
+- Marwan Gamal
 
 ## How it works
 
